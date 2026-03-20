@@ -1,2 +1,3 @@
 # demo-mini-project
-pesonal finance management system
+personal finance management system 
+author-  Pavan Sanvare
