@@ -1,3 +1,3 @@
 # demo-mini-project
 personal finance management system 
-author-  Pavan Sanvare
+author-  Pavan (Sipna College)
